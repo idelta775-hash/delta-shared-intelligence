@@ -1,0 +1,83 @@
+{
+  "status": "PASS_VIDEO_TECHNICAL",
+  "duration_s": 193.821333,
+  "bytes": 24337014,
+  "sha256": "83a9383ebf7099f85912b91f79c0bf51a486a8a9f0e360c4ce4d12b02fd45551",
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio"
+    },
+    {
+      "codec_name": "mov_text",
+      "codec_type": "subtitle"
+    }
+  ],
+  "timeline": [
+    {
+      "scene": 1,
+      "title": "Never Solve It Twice",
+      "start_s": 0,
+      "duration_s": 22.12
+    },
+    {
+      "scene": 2,
+      "title": "First resolution: virtual device failure",
+      "start_s": 22.12,
+      "duration_s": 22.12
+    },
+    {
+      "scene": 3,
+      "title": "One agent learns. Another retrieves.",
+      "start_s": 44.24,
+      "duration_s": 20.72
+    },
+    {
+      "scene": 4,
+      "title": "Repeat resolution: reuse the fix",
+      "start_s": 64.96,
+      "duration_s": 19.0
+    },
+    {
+      "scene": 5,
+      "title": "Human escalation: approval before learning",
+      "start_s": 83.96,
+      "duration_s": 21.88
+    },
+    {
+      "scene": 6,
+      "title": "Measure first versus repeat",
+      "start_s": 105.84,
+      "duration_s": 23.32
+    },
+    {
+      "scene": 7,
+      "title": "36 tickets, audited decisions",
+      "start_s": 129.16,
+      "duration_s": 23.12
+    },
+    {
+      "scene": 8,
+      "title": "Working application, reproducible evidence",
+      "start_s": 152.28,
+      "duration_s": 20.6
+    },
+    {
+      "scene": 9,
+      "title": "Keep the learning. Verify the action.",
+      "start_s": 172.88,
+      "duration_s": 20.92
+    }
+  ],
+  "full_decode": true,
+  "scope": "actual browser walkthrough of verified execution receipts and original application; fresh Cloud read and simulator execution; not unedited live capture",
+  "human_gate_tests": 8,
+  "human_operator_completed": false,
+  "public_submission": false
+}

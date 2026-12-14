@@ -1,0 +1,48 @@
+{
+  "status": "PASS_AUDIT_REPLAY_LAB",
+  "scope": "actual new independent Codex audit of retained V32 proposals and live-retrieved candidate receipts; same authored cases, no new retrieval or proposals; no operational actions",
+  "arms": {
+    "primary": {
+      "old": {
+        "correct": 6,
+        "n": 36,
+        "false_accepts": 0,
+        "wrong_known": 0
+      },
+      "new": {
+        "correct": 35,
+        "n": 36,
+        "false_accepts": 0,
+        "wrong_known": 0
+      },
+      "usage": {
+        "wall_s": 17.25,
+        "input_tokens": 28935,
+        "cached_input_tokens": 25728,
+        "output_tokens": 652,
+        "tool_calls": 0
+      }
+    },
+    "outage": {
+      "old": {
+        "correct": 35,
+        "n": 36,
+        "false_accepts": 0,
+        "wrong_known": 0
+      },
+      "new": {
+        "correct": 35,
+        "n": 36,
+        "false_accepts": 0,
+        "wrong_known": 0
+      },
+      "usage": {
+        "wall_s": 16.984,
+        "input_tokens": 29551,
+        "cached_input_tokens": 13952,
+        "output_tokens": 655,
+        "tool_calls": 0
+      }
+    }
+  }
+}

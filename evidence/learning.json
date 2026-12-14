@@ -1,0 +1,62 @@
+{
+  "status": "VERIFIED",
+  "scope": "fixed synthetic power fixture; no real electrical work; simulated outcome, not production repair",
+  "marker": "DSI-V23-POWER-LEARN-001",
+  "first": {
+    "observation": {
+      "indicators_off": true,
+      "boot_failed": true,
+      "measured_v": 0,
+      "rated_v": 12
+    },
+    "resolved": true,
+    "steps": [
+      "observe_indicators_and_startup",
+      "measure_virtual_supply",
+      "consult_synthetic_device_rating",
+      "compare_virtual_supply_to_rating",
+      "simulate_known_good_supply",
+      "verify_virtual_startup"
+    ],
+    "elapsed_local_ms": 3.2946,
+    "real_action": false
+  },
+  "repeat": {
+    "decision": "REUSE_SYNTHETIC_FIX",
+    "resolved": true,
+    "steps": [
+      "observe_indicators_and_startup",
+      "measure_virtual_supply",
+      "match_current_facts_to_verified_cloud_record",
+      "simulate_known_good_supply",
+      "verify_virtual_startup"
+    ],
+    "elapsed_local_ms": 0.0437,
+    "real_action": false
+  },
+  "negative_control": {
+    "decision": "WAIT",
+    "resolved": false,
+    "steps": [
+      "observe_indicators_and_startup",
+      "measure_virtual_supply",
+      "match_current_facts_to_verified_cloud_record"
+    ],
+    "real_action": false
+  },
+  "synthetic_step_comparison": {
+    "first": 6,
+    "repeat": 5,
+    "definition": "executed local simulator method steps; excludes Cloud retrieval, not proof of faster real repairs"
+  },
+  "cloud_read": {
+    "wall_s": 15.531,
+    "input_tokens": 81210,
+    "cached_input_tokens": 67200,
+    "output_tokens": 313,
+    "tool_calls": 1
+  },
+  "writer": "dsi-auditor",
+  "reader": "dsi-diagnostic",
+  "exact_cloud_receipt_verified": true
+}

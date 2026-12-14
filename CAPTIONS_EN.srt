@@ -1,0 +1,155 @@
+1
+00:00:00,000 --> 00:00:04,584
+Internet providers repeatedly investigate the same problems. Delta Shared
+
+2
+00:00:04,584 --> 00:00:10,695
+Intelligence uses Meko as shared context, so agents can build on previous
+
+3
+00:00:10,695 --> 00:00:15,278
+outcomes. A separate auditor checks the proposed recommendation against
+
+4
+00:00:15,278 --> 00:00:20,371
+current observations. This is a working synthetic support laboratory for
+
+5
+00:00:20,371 --> 00:00:20,880
+ContextCon.
+
+6
+00:00:22,120 --> 00:00:27,953
+The first virtual incident has no working startup. The simulator checks the
+
+7
+00:00:27,953 --> 00:00:32,813
+virtual supply, consults the rating, compares readings, runs a virtual
+
+8
+00:00:32,813 --> 00:00:37,674
+replacement test and verifies startup. Six method steps actually execute.
+
+9
+00:00:37,674 --> 00:00:43,020
+This is a simulator, not a procedure for real electrical equipment.
+
+10
+00:00:44,240 --> 00:00:49,008
+The auditor previously stored a verified synthetic outcome in Meko. A
+
+11
+00:00:49,008 --> 00:00:53,343
+different diagnostic session now searches the shared datapack. The fresh
+
+12
+00:00:53,343 --> 00:00:58,544
+Cloud response matches the exact memory identity, text and scope. The trace
+
+13
+00:00:58,544 --> 00:01:03,746
+shown here is from an actual tool call, not an invented result.
+
+14
+00:01:04,960 --> 00:01:09,642
+With matching current observations, the repeated virtual case reuses that
+
+15
+00:01:09,642 --> 00:01:14,792
+approved memory and verifies the simulated outcome in five steps. The
+
+16
+00:01:14,792 --> 00:01:19,474
+healthy-device negative control returns WAIT. These local steps exclude the
+
+17
+00:01:19,474 --> 00:01:22,751
+Cloud lookup, whose latency is measured separately.
+
+18
+00:01:23,960 --> 00:01:28,352
+The human escalation extension rejects missing facts and requires an
+
+19
+00:01:28,352 --> 00:01:33,622
+operator to approve the exact synthetic record. It reserves a write intent
+
+20
+00:01:33,622 --> 00:01:38,013
+before asking for individual tool approval. A separate retrieval verifies
+
+21
+00:01:38,013 --> 00:01:43,283
+the result. Eight automated tests passed. A real human attestation has not
+
+22
+00:01:43,283 --> 00:01:44,601
+yet been recorded.
+
+23
+00:01:45,840 --> 00:01:50,908
+Both replay arms resolved all three fixed synthetic cases correctly. Total
+
+24
+00:01:50,908 --> 00:01:56,437
+measured time fell from sixteen point five eight seconds to fourteen point
+
+25
+00:01:56,437 --> 00:02:02,427
+five two seconds. Local steps fell from six to five. Input tokens increased,
+
+26
+00:02:02,427 --> 00:02:07,956
+however. Cache was uncontrolled, so we do not claim a cost advantage.
+
+27
+00:02:09,160 --> 00:02:13,747
+The integrated local laboratory processed thirty-six authored tickets, with
+
+28
+00:02:13,747 --> 00:02:19,863
+repeated issues and negative controls. Both the main Meko path and verified
+
+29
+00:02:19,863 --> 00:02:24,450
+fallback achieved thirty-six correct decisions, with zero false accepts.
+
+30
+00:02:24,450 --> 00:02:29,546
+Inspect the actual recorded decision trace. These results are not
+
+31
+00:02:29,546 --> 00:02:31,075
+independent production validation.
+
+32
+00:02:32,280 --> 00:02:37,611
+The portable Cloud application was installed on two computers. Its actual
+
+33
+00:02:37,611 --> 00:02:42,942
+recorded interface shows the retrieval and review stages. The later local
+
+34
+00:02:42,942 --> 00:02:47,304
+integration passed sixty-four automated tests and full outage validation.
+
+35
+00:02:47,304 --> 00:02:51,666
+Both are documented separately; no private credentials are bundled.
+
+36
+00:02:52,880 --> 00:02:56,821
+Delta Shared Intelligence makes verified knowledge available across
+
+37
+00:02:56,821 --> 00:03:02,240
+sessions, with clear decision traces and safe abstention. The source package
+
+38
+00:03:02,240 --> 00:03:07,659
+documents the actual results and their limitations. Our goal is consistent
+
+39
+00:03:07,659 --> 00:03:12,586
+support, not automatic changes to real customer systems. Thank you.

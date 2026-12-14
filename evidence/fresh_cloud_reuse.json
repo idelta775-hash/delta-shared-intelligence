@@ -1,0 +1,61 @@
+{
+  "status": "PASS_LIVE_READ_AND_REUSE",
+  "scope": "synthetic simulator and one fresh read-only Meko Cloud lookup; no new memory write or human intervention",
+  "first": {
+    "observation": {
+      "indicators_off": true,
+      "boot_failed": true,
+      "measured_v": 0,
+      "rated_v": 12
+    },
+    "resolved": true,
+    "steps": [
+      "observe_indicators_and_startup",
+      "measure_virtual_supply",
+      "consult_synthetic_device_rating",
+      "compare_virtual_supply_to_rating",
+      "simulate_known_good_supply",
+      "verify_virtual_startup"
+    ],
+    "elapsed_local_ms": 0.4002,
+    "real_action": false
+  },
+  "retrieval": {
+    "tool": "context_search",
+    "reader": "dsi-diagnostic",
+    "writer": "dsi-auditor",
+    "exact_id_match": true,
+    "exact_text_hash_match": true,
+    "memory": "DSI-V23-POWER-LEARN-001 | SYNTHETIC SIMULATOR ONLY | indicators off; boot failed; virtual supply 0 V; rated 12 V | simulated known-good 12 V supply restored startup | reuse only when current facts match and verify startup; never perform real electrical or device changes automatically | approved synthetic laboratory replay.",
+    "usage": {
+      "wall_s": 16.172,
+      "input_tokens": 57519,
+      "cached_input_tokens": 51328,
+      "output_tokens": 307,
+      "tool_calls": 1
+    }
+  },
+  "repeat": {
+    "decision": "REUSE_SYNTHETIC_FIX",
+    "resolved": true,
+    "steps": [
+      "observe_indicators_and_startup",
+      "measure_virtual_supply",
+      "match_current_facts_to_verified_cloud_record",
+      "simulate_known_good_supply",
+      "verify_virtual_startup"
+    ],
+    "elapsed_local_ms": 0.0122,
+    "real_action": false
+  },
+  "negative": {
+    "decision": "WAIT",
+    "resolved": false,
+    "steps": [
+      "observe_indicators_and_startup",
+      "measure_virtual_supply",
+      "match_current_facts_to_verified_cloud_record"
+    ],
+    "real_action": false
+  }
+}

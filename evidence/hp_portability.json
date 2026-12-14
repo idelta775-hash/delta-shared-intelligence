@@ -1,0 +1,21 @@
+{
+  "python": "3.13.15",
+  "source_zip_sha256": "8fb3402556cc9c3a968007549a3a7f476107726faf31fa424b46f5f66749ac4c",
+  "install_exit": 0,
+  "pytest_exit": 0,
+  "pip_check": "No broken requirements found.",
+  "health": {
+    "status": "ready",
+    "scope": "synthetic_lab",
+    "production": false
+  },
+  "dashboard": true,
+  "fixtures": 36,
+  "fresh_results": "NOT_RUN",
+  "fresh_learning": "NOT_PREPARED",
+  "invalid_input_status": 422,
+  "status": "PASS_CLEAN_INSTALL_HTTP",
+  "server_stopped": true,
+  "no_credentials_copied": true,
+  "cloud_tested": false
+}

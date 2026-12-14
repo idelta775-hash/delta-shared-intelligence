@@ -1,0 +1,27 @@
+local_config.json
+state/
+.venv/
+__pycache__/
+.pytest_cache/
+*.log
+learning_state.json
+private_pre_extension/
+learning_*.png
+http_receipt.json
+http_smoke.py
+server.log
+video_private/
+bootstrap.local.json
+learning_state.write-intent
+
+# Local operator state and credentials
+human_approval.json
+human_approval.json.write-intent
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+codex_home/
+*.sqlite*
+private_cloud_trace/

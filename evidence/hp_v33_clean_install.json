@@ -1,0 +1,30 @@
+{
+  "status": "PASS_HP_CLEAN_INSTALL_HTTP",
+  "scope": "fresh HP venv, actual installed dependencies and loopback HTTP, no Cloud account or credentials",
+  "python": "3.13.15",
+  "checks": {
+    "install": true,
+    "no_credentials_copied": true,
+    "tests_44": true,
+    "health": true,
+    "dashboard": true,
+    "missing_config_detected": true,
+    "live_run_blocked": true,
+    "fixtures_36": true,
+    "no_fake_results": true,
+    "server_stopped": true
+  },
+  "source_sha256": "a617cd4aeea8436541a6a3760e4043506263986989e352c68654836c94a1110a",
+  "pip_check": "No broken requirements found.",
+  "pytest": "44 passed, 1 dependency deprecation warning",
+  "preflight": {
+    "status": "SETUP_REQUIRED",
+    "checks": {
+      "python_supported": true,
+      "synthetic_fixtures": true,
+      "configuration_present": false
+    },
+    "live_cloud_verified": false
+  },
+  "utc": "2026-12-14T00:08:27.001616+00:00"
+}

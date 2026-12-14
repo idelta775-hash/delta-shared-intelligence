@@ -1,0 +1,44 @@
+{
+  "datapack_id": "YOUR_DATAPACK_UUID",
+  "conversation_id": "YOUR_CONVERSATION_UUID",
+  "codex_home": "PATH_TO_AUTHORIZED_ISOLATED_CODEX_HOME",
+  "codex_exe": "PATH_TO_CODEX",
+  "registry": {
+    "OPTICAL": {
+      "document_id": "YOUR_DOCUMENT_UUID",
+      "chunk_id": "YOUR_CHUNK_UUID",
+      "sha256": "SHA256_OF_EXACT_RETURNED_CHUNK_TEXT"
+    },
+    "DNS": {
+      "document_id": "YOUR_DOCUMENT_UUID",
+      "chunk_id": "YOUR_CHUNK_UUID",
+      "sha256": "SHA256_OF_EXACT_RETURNED_CHUNK_TEXT"
+    },
+    "POWER": {
+      "document_id": "YOUR_DOCUMENT_UUID",
+      "chunk_id": "YOUR_CHUNK_UUID",
+      "sha256": "SHA256_OF_EXACT_RETURNED_CHUNK_TEXT"
+    },
+    "WIFI": {
+      "document_id": "YOUR_DOCUMENT_UUID",
+      "chunk_id": "YOUR_CHUNK_UUID",
+      "sha256": "SHA256_OF_EXACT_RETURNED_CHUNK_TEXT"
+    },
+    "BILLING": {
+      "document_id": "YOUR_DOCUMENT_UUID",
+      "chunk_id": "YOUR_CHUNK_UUID",
+      "sha256": "SHA256_OF_EXACT_RETURNED_CHUNK_TEXT"
+    },
+    "AUTH": {
+      "document_id": "YOUR_DOCUMENT_UUID",
+      "chunk_id": "YOUR_CHUNK_UUID",
+      "sha256": "SHA256_OF_EXACT_RETURNED_CHUNK_TEXT"
+    }
+  },
+  "memory": {
+    "id": "YOUR_APPROVED_MEMORY_UUID",
+    "sha256": "SHA256_OF_EXACT_MEMORY_TEXT"
+  },
+  "trace_id": "YOUR_APPROVED_TRACE_UUID",
+  "auditor_conversation_id": "YOUR_AUDITOR_CONVERSATION_UUID"
+}

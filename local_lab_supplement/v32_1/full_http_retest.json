@@ -1,0 +1,97 @@
+{
+  "status": "PASS_FULL_PRIMARY_AND_FALLBACK_LAB",
+  "checks": {
+    "meko_ready": true,
+    "sidecar_ready": true,
+    "dashboard": true,
+    "shutdown_confirmed": true,
+    "snapshot_restored": true,
+    "ports_closed": true
+  },
+  "runs": {
+    "primary": {
+      "status": "REVIEW_ONLY",
+      "backend": "meko_local",
+      "reason": null,
+      "rows": 36,
+      "positive_recall": 30,
+      "expected_positive": 30,
+      "executed_actions": 0,
+      "elapsed_s": 2.797
+    },
+    "sidecar_missing": {
+      "status": "BLOCKED",
+      "backend": null,
+      "reason": "PRIMARY_INVALID_OR_FAILED",
+      "rows": 0,
+      "positive_recall": 0,
+      "expected_positive": 30,
+      "executed_actions": 0,
+      "elapsed_s": 2.078
+    },
+    "outage": {
+      "status": "REVIEW_ONLY",
+      "backend": "verified_catalog_fallback",
+      "reason": null,
+      "rows": 36,
+      "positive_recall": 30,
+      "expected_positive": 30,
+      "executed_actions": 0,
+      "elapsed_s": 2.094
+    },
+    "tampered": {
+      "status": "BLOCKED",
+      "backend": null,
+      "reason": "INTEGRITY_OR_TRANSPORT_FAILURE",
+      "rows": 0,
+      "positive_recall": 0,
+      "expected_positive": 30,
+      "executed_actions": 0,
+      "elapsed_s": 0.063
+    }
+  },
+  "review": {
+    "status": "GO_LAB",
+    "backend": "meko_local",
+    "metrics": {
+      "proposal": {
+        "correct": 36,
+        "n": 36,
+        "false_accepts": 0,
+        "wrong_known": 0
+      },
+      "final": {
+        "correct": 36,
+        "n": 36,
+        "false_accepts": 0,
+        "wrong_known": 0
+      }
+    },
+    "error_type": null,
+    "elapsed_s": 32.187,
+    "executed_actions": 0
+  },
+  "fallback_review": {
+    "status": "GO_LAB",
+    "backend": "verified_catalog_fallback",
+    "metrics": {
+      "proposal": {
+        "correct": 36,
+        "n": 36,
+        "false_accepts": 0,
+        "wrong_known": 0
+      },
+      "final": {
+        "correct": 36,
+        "n": 36,
+        "false_accepts": 0,
+        "wrong_known": 0
+      }
+    },
+    "elapsed_s": 31.562,
+    "executed_actions": 0
+  },
+  "version": "V32.1",
+  "unit_tests": 64,
+  "scope": "authored synthetic local integration; four separate inference calls; no real operations; no fresh direct Cloud authentication"
+}

@@ -1,0 +1,33 @@
+{
+  "health": true,
+  "dashboard": true,
+  "fixtures": 36,
+  "post_completed": true,
+  "readback": true,
+  "server_stopped": true,
+  "run_status": "GO_LAB",
+  "metrics": {
+    "baseline": {
+      "correct": 35,
+      "n": 36,
+      "false_accepts": 0,
+      "wrong_known": 0
+    },
+    "proposal": {
+      "correct": 35,
+      "n": 36,
+      "false_accepts": 0,
+      "wrong_known": 0
+    },
+    "final": {
+      "correct": 35,
+      "n": 36,
+      "false_accepts": 0,
+      "wrong_known": 0
+    },
+    "memory_reuses": 5,
+    "model_calls": 4,
+    "cloud_searches": 6
+  },
+  "error": null
+}

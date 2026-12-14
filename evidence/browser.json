@@ -1,0 +1,11 @@
+{
+  "browser_rendered": true,
+  "benchmark_readback": true,
+  "learning_readback": true,
+  "server_stopped": true,
+  "video_verified": true,
+  "rows": 36,
+  "video_seconds": 22.28,
+  "video_bytes": 818038,
+  "video_scope": "Actual browser recording of persisted verified results; not a fresh live run."
+}

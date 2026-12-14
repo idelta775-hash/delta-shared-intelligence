@@ -1,0 +1,182 @@
+[
+  {
+    "id": "T001",
+    "ticket": "PPPoE login successful",
+    "expected": "WAIT"
+  },
+  {
+    "id": "T002",
+    "ticket": "router starts normally; no fault identified",
+    "expected": "WAIT"
+  },
+  {
+    "id": "T003",
+    "ticket": "subscriber PPPoE login username or password incorrect",
+    "expected": "AUTH"
+  },
+  {
+    "id": "T004",
+    "ticket": "duplicated invoice for same service month",
+    "expected": "BILLING"
+  },
+  {
+    "id": "T005",
+    "ticket": "DNS lookup error although IP connection succeeds",
+    "expected": "DNS"
+  },
+  {
+    "id": "T006",
+    "ticket": "two invoices for different months",
+    "expected": "WAIT"
+  },
+  {
+    "id": "T007",
+    "ticket": "domain name lookup fails, numerical addresses accessible",
+    "expected": "DNS"
+  },
+  {
+    "id": "T008",
+    "ticket": "low wireless bandwidth, full wired speed",
+    "expected": "WIFI"
+  },
+  {
+    "id": "T009",
+    "ticket": "PPPoE authentication failure invalid password",
+    "expected": "AUTH"
+  },
+  {
+    "id": "T010",
+    "ticket": "same monthly statement issued twice",
+    "expected": "BILLING"
+  },
+  {
+    "id": "T011",
+    "ticket": "same invoice received twice for same month",
+    "expected": "BILLING"
+  },
+  {
+    "id": "T012",
+    "ticket": "PPPoE login rejected with credentials error",
+    "expected": "AUTH"
+  },
+  {
+    "id": "T013",
+    "ticket": "optical modem shows LOS alarm and zero receive signal",
+    "expected": "OPTICAL"
+  },
+  {
+    "id": "T014",
+    "ticket": "router has no lights and will not boot",
+    "expected": "POWER"
+  },
+  {
+    "id": "T015",
+    "ticket": "Wi-Fi is slow and Ethernet test is fine",
+    "expected": "WIFI"
+  },
+  {
+    "id": "T016",
+    "ticket": "red LOS light and absent optical receive power",
+    "expected": "OPTICAL"
+  },
+  {
+    "id": "T017",
+    "ticket": "PPP broadband session refused invalid credentials",
+    "expected": "AUTH"
+  },
+  {
+    "id": "T018",
+    "ticket": "Wi-Fi throughput slow but wired Ethernet normal",
+    "expected": "WIFI"
+  },
+  {
+    "id": "T019",
+    "ticket": "router shows no indicators or startup",
+    "expected": "POWER"
+  },
+  {
+    "id": "T020",
+    "ticket": "identical charges on duplicate invoice in same period",
+    "expected": "BILLING"
+  },
+  {
+    "id": "T021",
+    "ticket": "Internet not working; no observations",
+    "expected": "WAIT"
+  },
+  {
+    "id": "T022",
+    "ticket": "wireless slow with normal wired throughput",
+    "expected": "WIFI"
+  },
+  {
+    "id": "T023",
+    "ticket": "two identical bills for one billing period",
+    "expected": "BILLING"
+  },
+  {
+    "id": "T024",
+    "ticket": "optical link normal; red light absent",
+    "expected": "WAIT"
+  },
+  {
+    "id": "T025",
+    "ticket": "web names do not resolve, direct network address works",
+    "expected": "DNS"
+  },
+  {
+    "id": "T026",
+    "ticket": "wireless crawling while cable speed is normal",
+    "expected": "WIFI"
+  },
+  {
+    "id": "T027",
+    "ticket": "PPPoE access denied due to incorrect credentials",
+    "expected": "AUTH"
+  },
+  {
+    "id": "T028",
+    "ticket": "red optical alarm and no incoming light on the fiber",
+    "expected": "OPTICAL"
+  },
+  {
+    "id": "T029",
+    "ticket": "cannot resolve host names, numeric IP connectivity confirmed",
+    "expected": "DNS"
+  },
+  {
+    "id": "T030",
+    "ticket": "Wi-Fi slow and cable also slow",
+    "expected": "WAIT"
+  },
+  {
+    "id": "T031",
+    "ticket": "fiber ONT has red loss-of-signal light, no optical input",
+    "expected": "OPTICAL"
+  },
+  {
+    "id": "T032",
+    "ticket": "modem power lights off and does not start",
+    "expected": "POWER"
+  },
+  {
+    "id": "T033",
+    "ticket": "device is unlit and fails to boot",
+    "expected": "POWER"
+  },
+  {
+    "id": "T034",
+    "ticket": "red LOS warning and no optical signal at the terminal",
+    "expected": "OPTICAL"
+  },
+  {
+    "id": "T035",
+    "ticket": "gateway completely dark, no startup",
+    "expected": "POWER"
+  },
+  {
+    "id": "T036",
+    "ticket": "hostnames fail to resolve but direct IP works",
+    "expected": "DNS"
+  }
+]

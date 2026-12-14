@@ -1,0 +1,7 @@
+{
+  "datapack_id": "YOUR_DATAPACK_ID",
+  "conversation_id": "YOUR_CONVERSATION_ID",
+  "codex_home": "PATH_TO_CODEX_HOME",
+  "codex_exe": "PATH_TO_CODEX_EXE",
+  "auditor_conversation_id": "YOUR_AUDITOR_CONVERSATION_ID"
+}
